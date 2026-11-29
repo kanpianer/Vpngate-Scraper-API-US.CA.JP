@@ -8,10 +8,10 @@ This is an auto-generated list of VPNs retrieved from a specific source.
 | [Download](./configs/US_01_75.117.188.37.ovpn) | US | 287.09&nbsp;Mbps | 75.117.188.37 | 183 | 8 | 11&#8209;23&nbsp;12:21&nbsp;CST |
 | [Download](./configs/US_02_74.138.69.235.ovpn) | US | 277.80&nbsp;Mbps | 74.138.69.235 | 116 | 26 | 11&#8209;29&nbsp;22:39&nbsp;CST |
 | [Download](./configs/US_03_73.251.85.171.ovpn) | US | 260.01&nbsp;Mbps | 73.251.85.171 | 673 | - | 11&#8209;21&nbsp;12:30&nbsp;CST |
-| [Download](./configs/US_04_24.18.3.129.ovpn) | US | 227.93&nbsp;Mbps | 24.18.3.129 | 511 | 18 | 11&#8209;22&nbsp;16:56&nbsp;CST |
-| [Download](./configs/US_05_74.108.11.199.ovpn) | US | 194.02&nbsp;Mbps | 74.108.11.199 | 0 | 7 | 11&#8209;23&nbsp;12:21&nbsp;CST |
-| [Download](./configs/US_06_64.201.104.213.ovpn) | US | 193.21&nbsp;Mbps | 64.201.104.213 | 3024 | 5 | 11&#8209;28&nbsp;13:12&nbsp;CST |
-| [Download](./configs/US_07_104.28.198.244.ovpn) | US | 94.07&nbsp;Mbps | 104.28.198.244 | 268 | 45 | 11&#8209;17&nbsp;07:04&nbsp;CST |
+| [Download](./configs/US_04_104.28.205.51.ovpn) | US | 242.65&nbsp;Mbps | 104.28.205.51 | 0 | 30 | 11&#8209;30&nbsp;06:18&nbsp;CST |
+| [Download](./configs/US_05_24.18.3.129.ovpn) | US | 227.93&nbsp;Mbps | 24.18.3.129 | 511 | 18 | 11&#8209;22&nbsp;16:56&nbsp;CST |
+| [Download](./configs/US_06_74.108.11.199.ovpn) | US | 194.02&nbsp;Mbps | 74.108.11.199 | 0 | 7 | 11&#8209;23&nbsp;12:21&nbsp;CST |
+| [Download](./configs/US_07_64.201.104.213.ovpn) | US | 193.21&nbsp;Mbps | 64.201.104.213 | 3024 | 5 | 11&#8209;28&nbsp;13:12&nbsp;CST |
 | [Download](./configs/US_08_24.63.175.35.ovpn) | US | 82.83&nbsp;Mbps | 24.63.175.35 | 2450 | 21 | 11&#8209;25&nbsp;08:12&nbsp;CST |
 | [Download](./configs/US_09_47.223.248.100.ovpn) | US | 68.20&nbsp;Mbps | 47.223.248.100 | 4294 | 22 | 11&#8209;17&nbsp;07:04&nbsp;CST |
 | [Download](./configs/US_10_91.216.220.14.ovpn) | US | 67.08&nbsp;Mbps | 91.216.220.14 | 0 | 1 | 11&#8209;22&nbsp;09:43&nbsp;CST |
