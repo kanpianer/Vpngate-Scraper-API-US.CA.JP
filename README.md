@@ -13,27 +13,27 @@ This is an auto-generated list of VPNs retrieved from a specific source.
 | [Download](./configs/US_06_74.108.11.199.ovpn) | US | 194.02&nbsp;Mbps | 74.108.11.199 | 0 | 7 | 11&#8209;23&nbsp;12:21&nbsp;CST |
 | [Download](./configs/US_07_64.201.104.213.ovpn) | US | 193.21&nbsp;Mbps | 64.201.104.213 | 3024 | 5 | 11&#8209;28&nbsp;13:12&nbsp;CST |
 | [Download](./configs/US_08_24.63.175.35.ovpn) | US | 82.83&nbsp;Mbps | 24.63.175.35 | 2450 | 21 | 11&#8209;25&nbsp;08:12&nbsp;CST |
-| [Download](./configs/US_09_47.223.248.100.ovpn) | US | 68.20&nbsp;Mbps | 47.223.248.100 | 4294 | 22 | 11&#8209;17&nbsp;07:04&nbsp;CST |
-| [Download](./configs/US_10_91.216.220.14.ovpn) | US | 67.08&nbsp;Mbps | 91.216.220.14 | 0 | 1 | 11&#8209;22&nbsp;09:43&nbsp;CST |
-| [Download](./configs/US_11_45.152.194.34.ovpn) | US | 60.45&nbsp;Mbps | 45.152.194.34 | 1573 | 67 | 11&#8209;22&nbsp;04:16&nbsp;CST |
-| [Download](./configs/US_12_76.143.95.5.ovpn) | US | 38.41&nbsp;Mbps | 76.143.95.5 | 492 | 21 | 11&#8209;23&nbsp;06:53&nbsp;CST |
-| [Download](./configs/US_13_209.198.168.221.ovpn) | US | 35.91&nbsp;Mbps | 209.198.168.221 | 813 | 21 | 11&#8209;18&nbsp;12:53&nbsp;CST |
+| [Download](./configs/US_09_91.216.220.14.ovpn) | US | 67.08&nbsp;Mbps | 91.216.220.14 | 0 | 1 | 11&#8209;22&nbsp;09:43&nbsp;CST |
+| [Download](./configs/US_10_45.152.194.34.ovpn) | US | 60.45&nbsp;Mbps | 45.152.194.34 | 1573 | 67 | 11&#8209;22&nbsp;04:16&nbsp;CST |
+| [Download](./configs/US_11_76.143.95.5.ovpn) | US | 38.41&nbsp;Mbps | 76.143.95.5 | 492 | 21 | 11&#8209;23&nbsp;06:53&nbsp;CST |
+| [Download](./configs/US_12_209.198.168.221.ovpn) | US | 35.91&nbsp;Mbps | 209.198.168.221 | 813 | 21 | 11&#8209;18&nbsp;12:53&nbsp;CST |
+| [Download](./configs/US_13_104.28.213.128.ovpn) | US | 30.81&nbsp;Mbps | 104.28.213.128 | 3126 | 39 | 12&#8209;01&nbsp;15:59&nbsp;CST |
 | [Download](./configs/US_14_70.185.198.133.ovpn) | US | 28.77&nbsp;Mbps | 70.185.198.133 | 776 | 28 | 11&#8209;17&nbsp;13:27&nbsp;CST |
 | [Download](./configs/CA_15_66.49.185.2.ovpn) | CA | 232.43&nbsp;Mbps | 66.49.185.2 | 0 | 13 | 11&#8209;15&nbsp;00:11&nbsp;CST |
 | [Download](./configs/CA_16_72.53.71.173.ovpn) | CA | 188.85&nbsp;Mbps | 72.53.71.173 | 2327 | 21 | 11&#8209;28&nbsp;07:47&nbsp;CST |
 | [Download](./configs/CA_17_134.41.192.106.ovpn) | CA | 160.63&nbsp;Mbps | 134.41.192.106 | 286 | 16 | 11&#8209;17&nbsp;13:27&nbsp;CST |
 | [Download](./configs/CA_18_79.182.16.54.ovpn) | CA | 65.51&nbsp;Mbps | 79.182.16.54 | 1680 | 1 | 11&#8209;09&nbsp;05:25&nbsp;CST |
 | [Download](./configs/CA_19_75.158.255.70.ovpn) | CA | 65.12&nbsp;Mbps | 75.158.255.70 | 2344 | 8 | 11&#8209;08&nbsp;08:56&nbsp;CST |
-| [Download](./configs/JP_20_126.58.189.49.ovpn) | JP | 590.52&nbsp;Mbps | 126.58.189.49 | 3315 | 11 | 12&#8209;01&nbsp;01:35&nbsp;CST |
-| [Download](./configs/JP_21_133.32.128.226.ovpn) | JP | 456.38&nbsp;Mbps | 133.32.128.226 | 2684 | 2 | 11&#8209;29&nbsp;22:39&nbsp;CST |
-| [Download](./configs/JP_22_27.114.75.76.ovpn) | JP | 396.65&nbsp;Mbps | 27.114.75.76 | 1403 | 3 | 12&#8209;01&nbsp;01:35&nbsp;CST |
-| [Download](./configs/JP_23_153.191.38.133.ovpn) | JP | 329.12&nbsp;Mbps | 153.191.38.133 | 4763 | 12 | 11&#8209;29&nbsp;06:16&nbsp;CST |
-| [Download](./configs/JP_24_106.159.47.126.ovpn) | JP | 276.16&nbsp;Mbps | 106.159.47.126 | 3963 | 12 | 11&#8209;29&nbsp;12:13&nbsp;CST |
+| [Download](./configs/JP_20_217.178.163.232.ovpn) | JP | 597.61&nbsp;Mbps | 217.178.163.232 | 3587 | 4 | 12&#8209;01&nbsp;15:59&nbsp;CST |
+| [Download](./configs/JP_21_126.58.189.49.ovpn) | JP | 590.52&nbsp;Mbps | 126.58.189.49 | 3315 | 11 | 12&#8209;01&nbsp;01:35&nbsp;CST |
+| [Download](./configs/JP_22_133.32.128.226.ovpn) | JP | 456.38&nbsp;Mbps | 133.32.128.226 | 2684 | 2 | 11&#8209;29&nbsp;22:39&nbsp;CST |
+| [Download](./configs/JP_23_27.114.75.76.ovpn) | JP | 396.65&nbsp;Mbps | 27.114.75.76 | 1403 | 3 | 12&#8209;01&nbsp;01:35&nbsp;CST |
+| [Download](./configs/JP_24_60.119.28.180.ovpn) | JP | 341.23&nbsp;Mbps | 60.119.28.180 | 1597 | 4 | 12&#8209;01&nbsp;15:59&nbsp;CST |
 | [Download](./configs/JP_25_133.32.182.217.ovpn) | JP | 251.76&nbsp;Mbps | 133.32.182.217 | 3732 | 24 | 11&#8209;30&nbsp;12:46&nbsp;CST |
-| [Download](./configs/JP_26_118.8.137.232.ovpn) | JP | 250.68&nbsp;Mbps | 118.8.137.232 | 1661 | 8 | 11&#8209;29&nbsp;12:13&nbsp;CST |
-| [Download](./configs/JP_27_210.194.88.144.ovpn) | JP | 228.26&nbsp;Mbps | 210.194.88.144 | 3502 | 17 | 12&#8209;01&nbsp;01:35&nbsp;CST |
+| [Download](./configs/JP_26_210.194.88.144.ovpn) | JP | 228.26&nbsp;Mbps | 210.194.88.144 | 3502 | 17 | 12&#8209;01&nbsp;01:35&nbsp;CST |
+| [Download](./configs/JP_27_138.64.80.188.ovpn) | JP | 148.46&nbsp;Mbps | 138.64.80.188 | 3395 | 20 | 12&#8209;01&nbsp;15:59&nbsp;CST |
 | [Download](./configs/JP_28_113.153.21.25.ovpn) | JP | 82.24&nbsp;Mbps | 113.153.21.25 | 4397 | 6 | 12&#8209;01&nbsp;01:35&nbsp;CST |
-| [Download](./configs/JP_29_180.59.230.60.ovpn) | JP | 47.25&nbsp;Mbps | 180.59.230.60 | 1196 | 25 | 11&#8209;29&nbsp;12:13&nbsp;CST |
+| [Download](./configs/JP_29_111.232.61.128.ovpn) | JP | 19.47&nbsp;Mbps | 111.232.61.128 | 1316 | 47 | 12&#8209;01&nbsp;15:59&nbsp;CST |
 
 
 ### Note: Please respect the terms of use for each VPN.
