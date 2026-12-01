@@ -104,7 +104,7 @@
             position: absolute;
             top: -1px;
             right: -1px;
-            width: 220px;
+            width: 240px;
             max-height: 80vh;
             overflow-y: auto;
             background: var(--bg);
@@ -120,6 +120,7 @@
             display: flex;
             align-items: center;
             justify-content: space-between;
+            gap: 8px;
             padding: 8px 10px;
             border-bottom: 1px solid var(--border);
             background: var(--surface);
@@ -127,6 +128,36 @@
             color: var(--muted);
             text-transform: uppercase;
             letter-spacing: 0.04em;
+        }
+
+        .edit-tabs {
+            display: inline-flex;
+            align-items: center;
+            gap: 10px;
+            min-width: 0;
+        }
+
+        .edit-tab {
+            background: none;
+            border: none;
+            padding: 0;
+            color: var(--muted);
+            font-family: inherit;
+            font-size: 11px;
+            font-weight: 400;
+            text-transform: uppercase;
+            letter-spacing: 0.04em;
+            cursor: pointer;
+            line-height: 1.4;
+        }
+
+        .edit-tab:hover {
+            color: var(--fg);
+        }
+
+        .edit-tab.active {
+            color: var(--fg);
+            font-weight: 600;
         }
 
         .edit-action-btn {
@@ -149,6 +180,10 @@
             padding: 4px 0;
         }
 
+        .edit-list[hidden] {
+            display: none;
+        }
+
         .edit-item {
             display: flex;
             align-items: center;
@@ -161,6 +196,37 @@
 
         .edit-item:hover {
             background: var(--surface-hover);
+        }
+
+        .edit-item-main {
+            display: flex;
+            align-items: center;
+            justify-content: space-between;
+            gap: 8px;
+            flex: 1;
+            min-width: 0;
+        }
+
+        .edit-item-label {
+            display: inline-flex;
+            align-items: baseline;
+            gap: 6px;
+            min-width: 0;
+            overflow: hidden;
+        }
+
+        .edit-item-sub {
+            color: var(--muted);
+            font-size: 11px;
+            overflow: hidden;
+            text-overflow: ellipsis;
+            white-space: nowrap;
+        }
+
+        .edit-item-count {
+            color: var(--muted);
+            font-size: 11px;
+            flex-shrink: 0;
         }
 
         .edit-item input[type="checkbox"] {
@@ -466,9 +532,9 @@
             type="button"
             class="edit-toggle"
             id="editToggle"
-            aria-label="编辑显示分类"
+            aria-label="编辑显示与过滤设置"
             aria-expanded="false"
-            title="显示 / 隐藏分类"
+            title="编辑显示列、排除国家与主题"
         >
             <svg viewBox="0 0 16 16" fill="none" stroke="currentColor" stroke-width="1.4" stroke-linecap="square" stroke-linejoin="miter" aria-hidden="true">
                 <path d="M11.5 2.5L13.5 4.5L5.25 12.75L2.5 13.5L3.25 10.75L11.5 2.5Z"/>
@@ -476,12 +542,16 @@
             </svg>
         </button>
 
-        <div class="edit-panel" id="editPanel" role="dialog" aria-label="分类显示设置">
+        <div class="edit-panel" id="editPanel" role="dialog" aria-label="显示与过滤设置">
             <div class="edit-panel-head">
-                <span>Columns</span>
+                <div class="edit-tabs" id="editTabs" role="tablist" aria-label="编辑分类">
+                    <button type="button" class="edit-tab active" data-tab="properties" role="tab" aria-selected="true">Properties</button>
+                    <button type="button" class="edit-tab" data-tab="countries" role="tab" aria-selected="false">Countries</button>
+                </div>
                 <button type="button" class="edit-action-btn" id="showAllBtn">All</button>
             </div>
-            <div class="edit-list" id="editList"></div>
+            <div class="edit-list" id="editList" role="tabpanel"></div>
+            <div class="edit-list" id="countryList" role="tabpanel" hidden></div>
             <div class="theme-row">
                 <span>Theme</span>
                 <div class="theme-options" id="themeOptions">
@@ -489,6 +559,10 @@
                     <button type="button" class="theme-btn" data-theme="light">Light</button>
                     <button type="button" class="theme-btn" data-theme="dark">Dark</button>
                 </div>
+            </div>
+            <div class="theme-row">
+                <span>Browser Data</span>
+                <button type="button" class="edit-action-btn" id="clearDataBtn" title="清除浏览器保存的设置">Clear</button>
             </div>
         </div>
 
@@ -505,8 +579,16 @@
     <script>
         (function () {
             const STORAGE_COLS_KEY = 'vgate_visible_columns_v2';
+            const STORAGE_EXCLUDED_COUNTRIES_KEY = 'vgate_excluded_countries_v1';
             const STORAGE_THEME_KEY = 'vgate_theme_v1';
             const COUNTRY_ORDER = { US: 1, CA: 2, JP: 3, KR: 4, TH: 5 };
+            const COUNTRY_NAMES = {
+                US: 'United States',
+                CA: 'Canada',
+                JP: 'Japan',
+                KR: 'South Korea',
+                TH: 'Thailand'
+            };
             const DEFAULT_HIDDEN_COLUMNS = new Set(['operator', 'message']);
 
             const COLUMNS = [
@@ -529,15 +611,28 @@
             let servers = [];
             let sortState = { key: null, dir: 'asc' };
             let visibleColumns = loadVisibleColumns();
+            let excludedCountries = loadExcludedCountries();
+            let activeEditTab = 'properties';
 
             const listFrame = document.getElementById('listFrame');
             const editToggle = document.getElementById('editToggle');
             const editPanel = document.getElementById('editPanel');
+            const editTabs = document.getElementById('editTabs');
             const editList = document.getElementById('editList');
+            const countryList = document.getElementById('countryList');
             const showAllBtn = document.getElementById('showAllBtn');
             const themeOptions = document.getElementById('themeOptions');
+            const clearDataBtn = document.getElementById('clearDataBtn');
             const tableHead = document.getElementById('tableHead');
             const tableBody = document.getElementById('tableBody');
+
+            function normalizeCountryCode(code) {
+                return String(code || '').trim().toUpperCase();
+            }
+
+            function getDefaultVisibleColumns() {
+                return new Set(COLUMNS.filter(c => !DEFAULT_HIDDEN_COLUMNS.has(c.key)).map(c => c.key));
+            }
 
             function loadVisibleColumns() {
                 try {
@@ -551,7 +646,7 @@
                         }
                     }
                 } catch (_) {}
-                return new Set(COLUMNS.filter(c => !DEFAULT_HIDDEN_COLUMNS.has(c.key)).map(c => c.key));
+                return getDefaultVisibleColumns();
             }
 
             function saveVisibleColumns() {
@@ -560,7 +655,29 @@
                 } catch (_) {}
             }
 
-            function applyTheme(theme) {
+            function loadExcludedCountries() {
+                try {
+                    const raw = localStorage.getItem(STORAGE_EXCLUDED_COUNTRIES_KEY);
+                    if (raw) {
+                        const parsed = JSON.parse(raw);
+                        if (Array.isArray(parsed)) {
+                            return new Set(parsed.map(normalizeCountryCode).filter(Boolean));
+                        }
+                    }
+                } catch (_) {}
+                return new Set();
+            }
+
+            function saveExcludedCountries() {
+                try {
+                    localStorage.setItem(
+                        STORAGE_EXCLUDED_COUNTRIES_KEY,
+                        JSON.stringify(Array.from(excludedCountries))
+                    );
+                } catch (_) {}
+            }
+
+            function applyTheme(theme, persist = true) {
                 if (theme === 'light' || theme === 'dark') {
                     document.documentElement.setAttribute('data-theme', theme);
                 } else {
@@ -569,17 +686,24 @@
                 themeOptions.querySelectorAll('.theme-btn').forEach(btn => {
                     btn.classList.toggle('active', btn.dataset.theme === theme);
                 });
-                try {
-                    localStorage.setItem(STORAGE_THEME_KEY, theme);
-                } catch (_) {}
+                if (persist) {
+                    try {
+                        localStorage.setItem(STORAGE_THEME_KEY, theme);
+                    } catch (_) {}
+                }
             }
 
             function initTheme() {
                 let saved = 'auto';
+                let hasSaved = false;
                 try {
-                    saved = localStorage.getItem(STORAGE_THEME_KEY) || 'auto';
+                    const raw = localStorage.getItem(STORAGE_THEME_KEY);
+                    if (raw) {
+                        saved = raw;
+                        hasSaved = true;
+                    }
                 } catch (_) {}
-                applyTheme(saved);
+                applyTheme(saved, hasSaved);
             }
 
             function formatSpeed(bps) {
@@ -668,8 +792,13 @@
                 return sa.localeCompare(sb) * sign;
             }
 
+            function getVisibleServers() {
+                if (excludedCountries.size === 0) return servers.slice();
+                return servers.filter(s => !excludedCountries.has(normalizeCountryCode(s.countryshort)));
+            }
+
             function getSortedServers() {
-                const list = servers.slice();
+                const list = getVisibleServers();
                 if (!sortState.key) {
                     list.sort((a, b) => {
                         const oa = COUNTRY_ORDER[a.countryshort] || 99;
@@ -864,6 +993,108 @@
                 });
             }
 
+            function getAvailableCountries() {
+                const map = new Map();
+                Object.keys(COUNTRY_ORDER).forEach(cc => {
+                    map.set(cc, {
+                        code: cc,
+                        name: COUNTRY_NAMES[cc] || cc,
+                        count: 0
+                    });
+                });
+                servers.forEach(s => {
+                    const cc = normalizeCountryCode(s.countryshort);
+                    if (!cc) return;
+                    if (!map.has(cc)) {
+                        map.set(cc, {
+                            code: cc,
+                            name: s.countrylong ? String(s.countrylong) : (COUNTRY_NAMES[cc] || cc),
+                            count: 0
+                        });
+                    } else if (s.countrylong && map.get(cc).name === cc) {
+                        map.get(cc).name = String(s.countrylong);
+                    }
+                    map.get(cc).count += 1;
+                });
+                excludedCountries.forEach(cc => {
+                    if (!map.has(cc)) {
+                        map.set(cc, {
+                            code: cc,
+                            name: COUNTRY_NAMES[cc] || cc,
+                            count: 0
+                        });
+                    }
+                });
+                return Array.from(map.values()).sort((a, b) => {
+                    const oa = COUNTRY_ORDER[a.code] || 99;
+                    const ob = COUNTRY_ORDER[b.code] || 99;
+                    if (oa !== ob) return oa - ob;
+                    return a.code.localeCompare(b.code);
+                });
+            }
+
+            function renderCountryList() {
+                countryList.innerHTML = '';
+                const countries = getAvailableCountries();
+                countries.forEach(country => {
+                    const label = document.createElement('label');
+                    label.className = 'edit-item';
+
+                    const checkbox = document.createElement('input');
+                    checkbox.type = 'checkbox';
+                    checkbox.checked = !excludedCountries.has(country.code);
+                    checkbox.addEventListener('change', () => {
+                        if (checkbox.checked) {
+                            excludedCountries.delete(country.code);
+                        } else {
+                            excludedCountries.add(country.code);
+                        }
+                        saveExcludedCountries();
+                        renderTable();
+                    });
+
+                    const main = document.createElement('span');
+                    main.className = 'edit-item-main';
+
+                    const labelWrap = document.createElement('span');
+                    labelWrap.className = 'edit-item-label';
+
+                    const codeSpan = document.createElement('span');
+                    codeSpan.textContent = country.code;
+
+                    const nameSpan = document.createElement('span');
+                    nameSpan.className = 'edit-item-sub';
+                    nameSpan.textContent = country.name;
+
+                    labelWrap.appendChild(codeSpan);
+                    if (country.name && country.name !== country.code) {
+                        labelWrap.appendChild(nameSpan);
+                    }
+
+                    const countSpan = document.createElement('span');
+                    countSpan.className = 'edit-item-count';
+                    countSpan.textContent = String(country.count);
+
+                    main.appendChild(labelWrap);
+                    main.appendChild(countSpan);
+
+                    label.appendChild(checkbox);
+                    label.appendChild(main);
+                    countryList.appendChild(label);
+                });
+            }
+
+            function setActiveEditTab(tab) {
+                activeEditTab = tab === 'countries' ? 'countries' : 'properties';
+                editTabs.querySelectorAll('.edit-tab').forEach(btn => {
+                    const isActive = btn.dataset.tab === activeEditTab;
+                    btn.classList.toggle('active', isActive);
+                    btn.setAttribute('aria-selected', String(isActive));
+                });
+                editList.hidden = activeEditTab !== 'properties';
+                countryList.hidden = activeEditTab !== 'countries';
+            }
+
             function setEditOpen(open) {
                 editPanel.classList.toggle('open', open);
                 editToggle.classList.toggle('active', open);
@@ -891,10 +1122,38 @@
                 }
             });
 
+            editTabs.addEventListener('click', (e) => {
+                const btn = e.target.closest('.edit-tab');
+                if (btn && btn.dataset.tab) {
+                    setActiveEditTab(btn.dataset.tab);
+                }
+            });
+
             showAllBtn.addEventListener('click', () => {
+                if (activeEditTab === 'countries') {
+                    excludedCountries.clear();
+                    saveExcludedCountries();
+                    renderCountryList();
+                    renderTable();
+                    return;
+                }
                 visibleColumns = new Set(COLUMNS.map(c => c.key));
                 saveVisibleColumns();
                 renderEditList();
+                renderTable();
+            });
+
+            clearDataBtn.addEventListener('click', () => {
+                try {
+                    localStorage.removeItem(STORAGE_COLS_KEY);
+                    localStorage.removeItem(STORAGE_EXCLUDED_COUNTRIES_KEY);
+                    localStorage.removeItem(STORAGE_THEME_KEY);
+                } catch (_) {}
+                visibleColumns = getDefaultVisibleColumns();
+                excludedCountries = new Set();
+                applyTheme('auto', false);
+                renderEditList();
+                renderCountryList();
                 renderTable();
             });
 
@@ -914,6 +1173,7 @@
                         const data = await res.json();
                         if (Array.isArray(data)) {
                             servers = data.map((s, idx) => ({ ...s, _originIndex: idx }));
+                            renderCountryList();
                             renderTable();
                             return;
                         }
@@ -923,7 +1183,9 @@
             }
 
             initTheme();
+            setActiveEditTab('properties');
             renderEditList();
+            renderCountryList();
             renderTable();
             loadData();
         })();
