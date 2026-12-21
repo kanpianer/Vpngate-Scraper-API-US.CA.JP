@@ -39,7 +39,7 @@ This is an auto-generated list of VPNs retrieved from a specific source. Web vie
 | [Download](./configs/KR_32_121.191.14.65.ovpn) | KR | 121.191.14.65 | 360.33&nbsp;Mbps | 345 | 19 | 12&#8209;21&nbsp;02:12&nbsp;CST | 26 | 3h 34m | 3.47 GB | 2weeks | 621340 | DESKTOP-8I4U5PA's owner | - |
 | [Download](./configs/KR_33_14.53.207.74.ovpn) | KR | 14.53.207.74 | 181.41&nbsp;Mbps | 4689 | 10 | 12&#8209;21&nbsp;02:12&nbsp;CST | 33 | 0m | 238.18 GB | 2weeks | 563664 | DESKTOP-NDEVHVL's owner | - |
 | [Download](./configs/KR_34_211.194.30.183.ovpn) | KR | 211.194.30.183 | 159.83&nbsp;Mbps | 2952 | 30 | 12&#8209;21&nbsp;06:03&nbsp;CST | 29 | 3h 46m | 43.31 GB | 2weeks | 570200 | DESKTOP-M6BFT0U's owner | - |
-| [Download](./configs/KR_35_112.145.48.12.ovpn) | KR | 112.145.48.12 | 94.38&nbsp;Mbps | 959 | 20 | 12&#8209;20&nbsp;21:58&nbsp;CST | 49 | 0m | 20.53 GB | 2weeks | 523705 | com's owner | - |
+| [Download](./configs/KR_35_61.75.19.150.ovpn) | KR | 61.75.19.150 | 94.65&nbsp;Mbps | 3588 | 0 | 12&#8209;21&nbsp;11:18&nbsp;CST | 1 | 0m | 294.26 GB | 2weeks | 581842 | DESKTOP-KDP36BH's owner | - |
 | [Download](./configs/KR_36_125.179.162.18.ovpn) | KR | 125.179.162.18 | 79.57&nbsp;Mbps | 2971 | 24 | 12&#8209;21&nbsp;02:12&nbsp;CST | 61 | 19h 48m | 202.84 GB | 2weeks | 615388 | DESKTOP-P66UOLU's owner | - |
 | [Download](./configs/KR_37_211.217.38.170.ovpn) | KR | 211.217.38.170 | 75.65&nbsp;Mbps | 4176 | 6 | 12&#8209;21&nbsp;09:45&nbsp;CST | 32 | 0m | 177.88 GB | 2weeks | 569799 | DESKTOP-JSAJU7M's owner | - |
 | [Download](./configs/KR_38_211.104.41.193.ovpn) | KR | 211.104.41.193 | 63.37&nbsp;Mbps | 2277 | 23 | 12&#8209;21&nbsp;06:03&nbsp;CST | 31 | 0m | 76.73 GB | 2weeks | 564568 | Noir's owner | - |
