@@ -32,8 +32,8 @@ This is an auto-generated list of VPNs retrieved from a specific source. Web vie
 | [Download](./configs/JP_25_59.166.196.76.ovpn) | JP | 59.166.196.76 | 212.74&nbsp;Mbps | 4908 | 13 | 12&#8209;21&nbsp;16:15&nbsp;CST | 16 | 11h 24m | 66.39 GB | 2weeks | 664571 | DESKTOP-M6QI3N0's owner | - |
 | [Download](./configs/JP_26_219.117.117.214.ovpn) | JP | 219.117.117.214 | 202.02&nbsp;Mbps | 1420 | 20 | 12&#8209;21&nbsp;02:12&nbsp;CST | 5 | 0m | 39.16 GB | 2weeks | 618040 | DESKTOP-I0B63D7's owner | - |
 | [Download](./configs/JP_27_219.124.62.253.ovpn) | JP | 219.124.62.253 | 136.88&nbsp;Mbps | 1841 | 5 | 12&#8209;21&nbsp;06:03&nbsp;CST | 8 | 7d 9h | 85.21 GB | 2weeks | 355438 | TABLET-BCSKSTI7's owner | - |
-| [Download](./configs/JP_28_150.9.93.230.ovpn) | JP | 150.9.93.230 | 97.71&nbsp;Mbps | 4009 | 2 | 12&#8209;20&nbsp;15:27&nbsp;CST | 3 | 9h 45m | 138.35 GB | 2weeks | 694148 | DESKTOP-UGGPES9's owner | - |
-| [Download](./configs/JP_29_60.140.142.26.ovpn) | JP | 60.140.142.26 | 97.31&nbsp;Mbps | 1808 | 7 | 12&#8209;21&nbsp;02:12&nbsp;CST | 9 | 0m | 149.84 GB | 2weeks | 627592 | yoshio's owner | - |
+| [Download](./configs/JP_28_60.140.142.26.ovpn) | JP | 60.140.142.26 | 97.31&nbsp;Mbps | 1808 | 7 | 12&#8209;21&nbsp;02:12&nbsp;CST | 9 | 0m | 149.84 GB | 2weeks | 627592 | yoshio's owner | - |
+| [Download](./configs/JP_29_126.77.164.69.ovpn) | JP | 126.77.164.69 | 95.27&nbsp;Mbps | 2377 | 12 | 12&#8209;22&nbsp;09:08&nbsp;CST | 12 | 1d 9h | 95.32 GB | 2weeks | 826725 | i7-PC's owner | - |
 | [Download](./configs/JP_30_120.138.132.23.ovpn) | JP | 120.138.132.23 | 84.28&nbsp;Mbps | 1682 | 29 | 12&#8209;20&nbsp;21:58&nbsp;CST | 8 | 0m | 181.34 GB | 2weeks | 640157 | DESKTOP-MR0823H's owner | - |
 | [Download](./configs/KR_31_175.193.130.180.ovpn) | KR | 175.193.130.180 | 208.29&nbsp;Mbps | 1359 | 12 | 12&#8209;22&nbsp;02:30&nbsp;CST | 33 | 0m | 44.35 GB | 2weeks | 549455 | DESKTOP-6M6L0V8's owner | - |
 | [Download](./configs/KR_32_211.54.39.33.ovpn) | KR | 211.54.39.33 | 166.87&nbsp;Mbps | 3283 | 7 | 12&#8209;22&nbsp;02:30&nbsp;CST | 1 | 1d 3h | 257.36 GB | 2weeks | 717710 | DESKTOP-KDP36BH's owner | - |
