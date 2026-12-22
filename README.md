@@ -35,26 +35,26 @@ This is an auto-generated list of VPNs retrieved from a specific source. Web vie
 | [Download](./configs/JP_28_60.140.142.26.ovpn) | JP | 60.140.142.26 | 97.31&nbsp;Mbps | 1808 | 7 | 12&#8209;21&nbsp;02:12&nbsp;CST | 9 | 0m | 149.84 GB | 2weeks | 627592 | yoshio's owner | - |
 | [Download](./configs/JP_29_126.77.164.69.ovpn) | JP | 126.77.164.69 | 95.27&nbsp;Mbps | 2377 | 12 | 12&#8209;22&nbsp;09:08&nbsp;CST | 12 | 1d 9h | 95.32 GB | 2weeks | 826725 | i7-PC's owner | - |
 | [Download](./configs/JP_30_120.138.132.23.ovpn) | JP | 120.138.132.23 | 84.28&nbsp;Mbps | 1682 | 29 | 12&#8209;20&nbsp;21:58&nbsp;CST | 8 | 0m | 181.34 GB | 2weeks | 640157 | DESKTOP-MR0823H's owner | - |
-| [Download](./configs/KR_31_175.193.130.180.ovpn) | KR | 175.193.130.180 | 208.29&nbsp;Mbps | 1359 | 12 | 12&#8209;22&nbsp;02:30&nbsp;CST | 33 | 0m | 44.35 GB | 2weeks | 549455 | DESKTOP-6M6L0V8's owner | - |
-| [Download](./configs/KR_32_211.54.39.33.ovpn) | KR | 211.54.39.33 | 166.87&nbsp;Mbps | 3283 | 7 | 12&#8209;22&nbsp;02:30&nbsp;CST | 1 | 1d 3h | 257.36 GB | 2weeks | 717710 | DESKTOP-KDP36BH's owner | - |
-| [Download](./configs/KR_33_222.105.36.53.ovpn) | KR | 222.105.36.53 | 124.10&nbsp;Mbps | 2581 | 28 | 12&#8209;22&nbsp;02:30&nbsp;CST | 31 | 1d 0h | 229.33 GB | 2weeks | 664421 | Win11-01's owner | - |
-| [Download](./configs/KR_34_121.164.184.188.ovpn) | KR | 121.164.184.188 | 105.96&nbsp;Mbps | 4078 | 30 | 12&#8209;21&nbsp;16:15&nbsp;CST | 31 | 0m | 238.87 GB | 2weeks | 585289 | DESKTOP-6KTM316's owner | - |
-| [Download](./configs/KR_35_61.75.19.150.ovpn) | KR | 61.75.19.150 | 94.65&nbsp;Mbps | 3588 | 0 | 12&#8209;21&nbsp;11:18&nbsp;CST | 1 | 0m | 294.26 GB | 2weeks | 581842 | DESKTOP-KDP36BH's owner | - |
-| [Download](./configs/KR_36_118.34.232.145.ovpn) | KR | 118.34.232.145 | 88.46&nbsp;Mbps | 4015 | 88 | 12&#8209;21&nbsp;16:15&nbsp;CST | 29 | 1d 11h | 270.01 GB | 2weeks | 793124 | DESKTOP-1MM9GVO's owner | - |
-| [Download](./configs/KR_37_175.214.80.206.ovpn) | KR | 175.214.80.206 | 83.50&nbsp;Mbps | 2634 | 0 | 12&#8209;21&nbsp;16:15&nbsp;CST | 1 | 0m | 109.69 GB | 2weeks | 599051 | DESKTOP-KDP36BH's owner | - |
-| [Download](./configs/KR_38_27.100.180.122.ovpn) | KR | 27.100.180.122 | 81.48&nbsp;Mbps | 4359 | 30 | 12&#8209;22&nbsp;02:30&nbsp;CST | 44 | 0m | 167.20 GB | 2weeks | 538700 | Lance's owner | - |
-| [Download](./configs/KR_39_211.217.38.170.ovpn) | KR | 211.217.38.170 | 75.65&nbsp;Mbps | 4176 | 6 | 12&#8209;21&nbsp;09:45&nbsp;CST | 32 | 0m | 177.88 GB | 2weeks | 569799 | DESKTOP-JSAJU7M's owner | - |
+| [Download](./configs/KR_31_123.199.22.154.ovpn) | KR | 123.199.22.154 | 316.79&nbsp;Mbps | 4102 | 29 | 12&#8209;22&nbsp;16:19&nbsp;CST | 39 | 0m | 83.45 GB | 2weeks | 526819 | S1mp1004's owner | - |
+| [Download](./configs/KR_32_175.193.130.180.ovpn) | KR | 175.193.130.180 | 208.29&nbsp;Mbps | 1359 | 12 | 12&#8209;22&nbsp;02:30&nbsp;CST | 33 | 0m | 44.35 GB | 2weeks | 549455 | DESKTOP-6M6L0V8's owner | - |
+| [Download](./configs/KR_33_211.54.39.33.ovpn) | KR | 211.54.39.33 | 166.87&nbsp;Mbps | 3283 | 7 | 12&#8209;22&nbsp;02:30&nbsp;CST | 1 | 1d 3h | 257.36 GB | 2weeks | 717710 | DESKTOP-KDP36BH's owner | - |
+| [Download](./configs/KR_34_222.105.36.53.ovpn) | KR | 222.105.36.53 | 124.10&nbsp;Mbps | 2581 | 28 | 12&#8209;22&nbsp;02:30&nbsp;CST | 31 | 1d 0h | 229.33 GB | 2weeks | 664421 | Win11-01's owner | - |
+| [Download](./configs/KR_35_121.164.184.188.ovpn) | KR | 121.164.184.188 | 105.96&nbsp;Mbps | 4078 | 30 | 12&#8209;21&nbsp;16:15&nbsp;CST | 31 | 0m | 238.87 GB | 2weeks | 585289 | DESKTOP-6KTM316's owner | - |
+| [Download](./configs/KR_36_125.136.14.244.ovpn) | KR | 125.136.14.244 | 94.00&nbsp;Mbps | 580 | 23 | 12&#8209;22&nbsp;16:19&nbsp;CST | 30 | 0m | 21.11 GB | 2weeks | 542884 | DESKTOP-A5T4GGS's owner | - |
+| [Download](./configs/KR_37_118.34.232.145.ovpn) | KR | 118.34.232.145 | 88.46&nbsp;Mbps | 4015 | 88 | 12&#8209;21&nbsp;16:15&nbsp;CST | 29 | 1d 11h | 270.01 GB | 2weeks | 793124 | DESKTOP-1MM9GVO's owner | - |
+| [Download](./configs/KR_38_175.214.80.206.ovpn) | KR | 175.214.80.206 | 83.50&nbsp;Mbps | 2634 | 0 | 12&#8209;21&nbsp;16:15&nbsp;CST | 1 | 0m | 109.69 GB | 2weeks | 599051 | DESKTOP-KDP36BH's owner | - |
+| [Download](./configs/KR_39_27.100.180.122.ovpn) | KR | 27.100.180.122 | 81.48&nbsp;Mbps | 4359 | 30 | 12&#8209;22&nbsp;02:30&nbsp;CST | 44 | 0m | 167.20 GB | 2weeks | 538700 | Lance's owner | - |
 | [Download](./configs/KR_40_61.75.20.102.ovpn) | KR | 61.75.20.102 | 42.24&nbsp;Mbps | 3180 | 9 | 12&#8209;22&nbsp;02:30&nbsp;CST | 1 | 1d 3h | 215.46 GB | 2weeks | 732671 | DESKTOP-KDP36BH's owner | - |
 | [Download](./configs/TH_41_27.130.178.241.ovpn) | TH | 27.130.178.241 | 781.69&nbsp;Mbps | 2110 | 24 | 12&#8209;19&nbsp;23:17&nbsp;CST | 16 | 3h 29m | 109.46 GB | 2weeks | 618333 | PopperBNK48's owner | - |
 | [Download](./configs/TH_42_180.183.150.146.ovpn) | TH | 180.183.150.146 | 705.84&nbsp;Mbps | 2437 | 133 | 12&#8209;21&nbsp;02:12&nbsp;CST | 10 | 1d 3h | 629.88 GB | 2weeks | 793156 | LAPTOP-TU76OFJ9's owner | - |
 | [Download](./configs/TH_43_171.4.183.101.ovpn) | TH | 171.4.183.101 | 664.56&nbsp;Mbps | 1210 | 78 | 12&#8209;19&nbsp;23:17&nbsp;CST | 3 | 0m | 206.59 GB | 2weeks | 642024 | IHC-Rangsit's owner | - |
 | [Download](./configs/TH_44_27.130.205.155.ovpn) | TH | 27.130.205.155 | 505.41&nbsp;Mbps | 2093 | 67 | 12&#8209;21&nbsp;09:45&nbsp;CST | 13 | 9h 18m | 326.72 GB | 2weeks | 681961 | DESKTOP-02UBECV's owner | - |
-| [Download](./configs/TH_45_27.130.180.15.ovpn) | TH | 27.130.180.15 | 231.70&nbsp;Mbps | 3263 | 47 | 12&#8209;21&nbsp;02:12&nbsp;CST | 10 | 19h 48m | 412.79 GB | 2weeks | 696014 | DESKTOP-M9AF2U7's owner | - |
-| [Download](./configs/TH_46_27.130.176.110.ovpn) | TH | 27.130.176.110 | 213.95&nbsp;Mbps | 1389 | 18 | 12&#8209;21&nbsp;02:12&nbsp;CST | 15 | 0m | 188.86 GB | 2weeks | 622028 | Theau's owner | - |
-| [Download](./configs/TH_47_103.40.118.128.ovpn) | TH | 103.40.118.128 | 87.56&nbsp;Mbps | 1332 | 17 | 12&#8209;20&nbsp;03:27&nbsp;CST | 1 | 7h 18m | 84.21 GB | 2weeks | 626952 | DESKTOP-TKL8TSG's owner | - |
-| [Download](./configs/TH_48_183.88.86.219.ovpn) | TH | 183.88.86.219 | 84.96&nbsp;Mbps | 1955 | 34 | 12&#8209;20&nbsp;03:27&nbsp;CST | 13 | 23h 33m | 224.04 GB | 2weeks | 716791 | DESKTOP-SCJE5TM's owner | - |
-| [Download](./configs/TH_49_183.89.72.191.ovpn) | TH | 183.89.72.191 | 83.28&nbsp;Mbps | 772 | 46 | 12&#8209;21&nbsp;02:12&nbsp;CST | 12 | 3h 34m | 64.41 GB | 2weeks | 675312 | LAPTOP-4UO74MCD's owner | - |
-| [Download](./configs/TH_50_27.130.153.210.ovpn) | TH | 27.130.153.210 | 80.70&nbsp;Mbps | 2394 | 8 | 12&#8209;19&nbsp;11:27&nbsp;CST | 18 | 7d 10h | 179.74 GB | 2weeks | 370940 | DESKTOP-FMCLNOJ's owner | - |
+| [Download](./configs/TH_45_183.89.104.32.ovpn) | TH | 183.89.104.32 | 358.28&nbsp;Mbps | 426 | 88 | 12&#8209;22&nbsp;16:19&nbsp;CST | 11 | 1d 11h | 32.56 GB | 2weeks | 865636 | lnwllos's owner | - |
+| [Download](./configs/TH_46_27.130.180.15.ovpn) | TH | 27.130.180.15 | 231.70&nbsp;Mbps | 3263 | 47 | 12&#8209;21&nbsp;02:12&nbsp;CST | 10 | 19h 48m | 412.79 GB | 2weeks | 696014 | DESKTOP-M9AF2U7's owner | - |
+| [Download](./configs/TH_47_27.130.176.110.ovpn) | TH | 27.130.176.110 | 213.95&nbsp;Mbps | 1389 | 18 | 12&#8209;21&nbsp;02:12&nbsp;CST | 15 | 0m | 188.86 GB | 2weeks | 622028 | Theau's owner | - |
+| [Download](./configs/TH_48_103.40.118.128.ovpn) | TH | 103.40.118.128 | 87.56&nbsp;Mbps | 1332 | 17 | 12&#8209;20&nbsp;03:27&nbsp;CST | 1 | 7h 18m | 84.21 GB | 2weeks | 626952 | DESKTOP-TKL8TSG's owner | - |
+| [Download](./configs/TH_49_183.88.86.219.ovpn) | TH | 183.88.86.219 | 84.96&nbsp;Mbps | 1955 | 34 | 12&#8209;20&nbsp;03:27&nbsp;CST | 13 | 23h 33m | 224.04 GB | 2weeks | 716791 | DESKTOP-SCJE5TM's owner | - |
+| [Download](./configs/TH_50_183.89.72.191.ovpn) | TH | 183.89.72.191 | 83.28&nbsp;Mbps | 772 | 46 | 12&#8209;21&nbsp;02:12&nbsp;CST | 12 | 3h 34m | 64.41 GB | 2weeks | 675312 | LAPTOP-4UO74MCD's owner | - |
 
 
 ### Note: Please respect the terms of use for each VPN.
