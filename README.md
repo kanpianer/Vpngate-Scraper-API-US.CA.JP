@@ -6,12 +6,12 @@ This is an auto-generated list of VPNs retrieved from a specific source. Web vie
 |--------|----|---------------|-------|-------|----------|--------|------|--------|---------|---------|-------|----------|---------|
 | [Download](./configs/US_00_64.44.31.151.ovpn) | US | 64.44.31.151 | 528.89&nbsp;Mbps | 1 | 349 | 12&#8209;20&nbsp;21:58&nbsp;CST | 3 | 5d 22h | 7.84 KB | 2weeks | 866207 | Micheal Zimbabwe | Public volunteer VPN relay. |
 | [Download](./configs/US_01_76.93.188.37.ovpn) | US | 76.93.188.37 | 443.95&nbsp;Mbps | 2802 | 0 | 12&#8209;20&nbsp;06:41&nbsp;CST | 28 | 0m | 79.60 GB | 2weeks | 429260 | MS4's owner | - |
-| [Download](./configs/US_02_72.216.173.35.ovpn) | US | 72.216.173.35 | 366.04&nbsp;Mbps | 1722 | 64 | 12&#8209;20&nbsp;03:27&nbsp;CST | 25 | 7h 18m | 54.70 GB | 2weeks | 482584 | LukeWortLaptop's owner | - |
-| [Download](./configs/US_03_67.159.52.10.ovpn) | US | 67.159.52.10 | 294.08&nbsp;Mbps | 145 | 0 | 12&#8209;18&nbsp;09:08&nbsp;CST | 16 | 4h 33m | 23.77 GB | 2weeks | 471815 | DESKTOP-MUU0UL6's owner | - |
-| [Download](./configs/US_04_47.151.90.187.ovpn) | US | 47.151.90.187 | 283.47&nbsp;Mbps | 4255 | 3 | 12&#8209;19&nbsp;23:17&nbsp;CST | 6 | 3h 29m | 182.76 GB | 2weeks | 507183 | DESKTOP-G53OKQC's owner | - |
-| [Download](./configs/US_05_76.88.245.7.ovpn) | US | 76.88.245.7 | 273.86&nbsp;Mbps | 1170 | 1 | 12&#8209;21&nbsp;09:45&nbsp;CST | - | 0m | 42.59 GB | 2weeks | 1203935 | J-kiatcomputer's owner | - |
-| [Download](./configs/US_06_47.144.229.47.ovpn) | US | 47.144.229.47 | 167.44&nbsp;Mbps | 4511 | 67 | 12&#8209;17&nbsp;19:23&nbsp;CST | 8 | 20h 53m | 77.36 GB | 2weeks | 577487 | Imanotsurugi's owner | - |
-| [Download](./configs/US_07_74.89.43.70.ovpn) | US | 74.89.43.70 | 131.10&nbsp;Mbps | 26 | 0 | 12&#8209;14&nbsp;08:33&nbsp;CST | - | 0m | 192.66 MB | 2weeks | 1143497 | dom's owner | - |
+| [Download](./configs/US_02_98.171.131.179.ovpn) | US | 98.171.131.179 | 443.95&nbsp;Mbps | 3628 | 72 | 12&#8209;23&nbsp;05:46&nbsp;CST | 28 | 3h 49m | 84.25 GB | 2weeks | 467321 | MS4's owner | - |
+| [Download](./configs/US_03_72.216.173.35.ovpn) | US | 72.216.173.35 | 366.04&nbsp;Mbps | 1722 | 64 | 12&#8209;20&nbsp;03:27&nbsp;CST | 25 | 7h 18m | 54.70 GB | 2weeks | 482584 | LukeWortLaptop's owner | - |
+| [Download](./configs/US_04_67.159.52.10.ovpn) | US | 67.159.52.10 | 294.08&nbsp;Mbps | 145 | 0 | 12&#8209;18&nbsp;09:08&nbsp;CST | 16 | 4h 33m | 23.77 GB | 2weeks | 471815 | DESKTOP-MUU0UL6's owner | - |
+| [Download](./configs/US_05_47.151.90.187.ovpn) | US | 47.151.90.187 | 283.47&nbsp;Mbps | 4255 | 3 | 12&#8209;19&nbsp;23:17&nbsp;CST | 6 | 3h 29m | 182.76 GB | 2weeks | 507183 | DESKTOP-G53OKQC's owner | - |
+| [Download](./configs/US_06_76.88.245.7.ovpn) | US | 76.88.245.7 | 273.86&nbsp;Mbps | 1170 | 1 | 12&#8209;21&nbsp;09:45&nbsp;CST | - | 0m | 42.59 GB | 2weeks | 1203935 | J-kiatcomputer's owner | - |
+| [Download](./configs/US_07_47.144.229.47.ovpn) | US | 47.144.229.47 | 167.44&nbsp;Mbps | 4511 | 67 | 12&#8209;17&nbsp;19:23&nbsp;CST | 8 | 20h 53m | 77.36 GB | 2weeks | 577487 | Imanotsurugi's owner | - |
 | [Download](./configs/US_08_75.138.181.35.ovpn) | US | 75.138.181.35 | 119.16&nbsp;Mbps | 3087 | 1 | 12&#8209;21&nbsp;09:45&nbsp;CST | 23 | 0m | 58.85 GB | 2weeks | 1790264 | HP_04's owner | - |
 | [Download](./configs/US_09_98.113.157.118.ovpn) | US | 98.113.157.118 | 75.79&nbsp;Mbps | 2394 | 64 | 12&#8209;18&nbsp;15:37&nbsp;CST | 8 | 0m | 102.41 GB | 2weeks | 2069727 | DESKTOP-4U86L97's owner | - |
 | [Download](./configs/US_10_173.217.122.130.ovpn) | US | 173.217.122.130 | 74.29&nbsp;Mbps | 103 | 0 | 12&#8209;17&nbsp;12:11&nbsp;CST | 18 | 0m | 7.54 GB | 2weeks | 448838 | Wonderstorm's owner | - |
