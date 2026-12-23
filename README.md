@@ -17,7 +17,7 @@ This is an auto-generated list of VPNs retrieved from a specific source. Web vie
 | [Download](./configs/US_10_98.113.157.118.ovpn) | US | 98.113.157.118 | 75.79&nbsp;Mbps | 2394 | 64 | 12&#8209;18&nbsp;15:37&nbsp;CST | 8 | 0m | 102.41 GB | 2weeks | 2069727 | DESKTOP-4U86L97's owner | - |
 | [Download](./configs/US_11_104.28.230.244.ovpn) | US | 104.28.230.244 | 59.32&nbsp;Mbps | 472 | 3 | 12&#8209;21&nbsp;06:03&nbsp;CST | 25 | 7h 21m | 174.39 GB | 2weeks | 1767972 | DESKTOP-2PEM1R3's owner | - |
 | [Download](./configs/US_12_50.7.157.44.ovpn) | US | 50.7.157.44 | 35.87&nbsp;Mbps | 0 | 0 | 12&#8209;21&nbsp;06:03&nbsp;CST | 1 | 0m | 0 B | 2weeks | 460439 | LAPTOP-97SP18SH's owner | - |
-| [Download](./configs/US_13_70.185.198.133.ovpn) | US | 70.185.198.133 | 28.77&nbsp;Mbps | 821 | 28 | 12&#8209;17&nbsp;12:11&nbsp;CST | 18 | 0m | 26.77 GB | 2weeks | 1870869 | DESKTOP-LRDOI21's owner | - |
+| [Download](./configs/US_13_136.176.75.18.ovpn) | US | 136.176.75.18 | 34.10&nbsp;Mbps | 17 | 1 | 12&#8209;23&nbsp;16:09&nbsp;CST | 24 | 0m | 1.66 GB | 2weeks | 1660365 | 83RKU7's owner | - |
 | [Download](./configs/US_14_50.24.129.93.ovpn) | US | 50.24.129.93 | 13.80&nbsp;Mbps | 26 | 0 | 12&#8209;21&nbsp;02:12&nbsp;CST | - | 0m | 2.03 GB | 2weeks | 581778 | doublejhan88's owner | - |
 | [Download](./configs/CA_15_66.49.185.2.ovpn) | CA | 66.49.185.2 | 232.43&nbsp;Mbps | 0 | 1 | 11&#8209;15&nbsp;00:11&nbsp;CST | 13 | 2h 58m | 1018.51 KB | 2weeks | 644310 | DESKTOP-AFAUH6N's owner | - |
 | [Download](./configs/CA_16_72.53.71.173.ovpn) | CA | 72.53.71.173 | 188.85&nbsp;Mbps | 2327 | 7 | 11&#8209;28&nbsp;07:47&nbsp;CST | 21 | 1d 2h | 25.08 GB | 2weeks | 715548 | DESKTOP-SO3858T's owner | - |
@@ -36,14 +36,14 @@ This is an auto-generated list of VPNs retrieved from a specific source. Web vie
 | [Download](./configs/JP_29_126.77.164.69.ovpn) | JP | 126.77.164.69 | 95.27&nbsp;Mbps | 2377 | 12 | 12&#8209;22&nbsp;09:08&nbsp;CST | 12 | 1d 9h | 95.32 GB | 2weeks | 826725 | i7-PC's owner | - |
 | [Download](./configs/JP_30_120.138.132.23.ovpn) | JP | 120.138.132.23 | 84.28&nbsp;Mbps | 1682 | 29 | 12&#8209;20&nbsp;21:58&nbsp;CST | 8 | 0m | 181.34 GB | 2weeks | 640157 | DESKTOP-MR0823H's owner | - |
 | [Download](./configs/KR_31_218.159.20.34.ovpn) | KR | 218.159.20.34 | 451.90&nbsp;Mbps | 2440 | 1 | 12&#8209;23&nbsp;00:25&nbsp;CST | 30 | 0m | 325.80 GB | 2weeks | 567381 | DESKTOP-AJPE6A1's owner | - |
-| [Download](./configs/KR_32_123.199.22.154.ovpn) | KR | 123.199.22.154 | 316.79&nbsp;Mbps | 4102 | 29 | 12&#8209;22&nbsp;16:19&nbsp;CST | 39 | 0m | 83.45 GB | 2weeks | 526819 | S1mp1004's owner | - |
-| [Download](./configs/KR_33_211.248.8.124.ovpn) | KR | 211.248.8.124 | 185.36&nbsp;Mbps | 3143 | 33 | 12&#8209;23&nbsp;09:54&nbsp;CST | 29 | 7h 25m | 224.98 GB | 2weeks | 584802 | PC's owner | - |
-| [Download](./configs/KR_34_211.194.30.183.ovpn) | KR | 211.194.30.183 | 174.74&nbsp;Mbps | 4196 | 35 | 12&#8209;23&nbsp;09:54&nbsp;CST | 31 | 2d 9h | 71.93 GB | 2weeks | 832874 | DESKTOP-M6BFT0U's owner | - |
-| [Download](./configs/KR_35_125.136.14.244.ovpn) | KR | 125.136.14.244 | 94.00&nbsp;Mbps | 580 | 23 | 12&#8209;22&nbsp;16:19&nbsp;CST | 30 | 0m | 21.11 GB | 2weeks | 542884 | DESKTOP-A5T4GGS's owner | - |
-| [Download](./configs/KR_36_121.136.113.227.ovpn) | KR | 121.136.113.227 | 92.16&nbsp;Mbps | 0 | 0 | 12&#8209;23&nbsp;09:54&nbsp;CST | 32 | 39d 5h | 0 B | 2weeks | 1320024 | ShooRan | - |
-| [Download](./configs/KR_37_175.205.138.146.ovpn) | KR | 175.205.138.146 | 86.40&nbsp;Mbps | 2014 | 29 | 12&#8209;23&nbsp;00:25&nbsp;CST | 34 | 0m | 39.60 GB | 2weeks | 564160 | DESKTOP-V899E2I's owner | - |
-| [Download](./configs/KR_38_211.111.234.8.ovpn) | KR | 211.111.234.8 | 80.89&nbsp;Mbps | 4875 | 52 | 12&#8209;23&nbsp;09:54&nbsp;CST | 37 | 7h 25m | 129.49 GB | 2weeks | 575644 | DESKTOP-N29EKDK's owner | - |
-| [Download](./configs/KR_39_221.160.244.17.ovpn) | KR | 221.160.244.17 | 80.16&nbsp;Mbps | 4607 | 22 | 12&#8209;23&nbsp;00:25&nbsp;CST | 30 | 1d 22h | 119.97 GB | 2weeks | 769029 | Haruen's owner | - |
+| [Download](./configs/KR_32_211.248.8.124.ovpn) | KR | 211.248.8.124 | 185.36&nbsp;Mbps | 3143 | 33 | 12&#8209;23&nbsp;09:54&nbsp;CST | 29 | 7h 25m | 224.98 GB | 2weeks | 584802 | PC's owner | - |
+| [Download](./configs/KR_33_211.194.30.183.ovpn) | KR | 211.194.30.183 | 174.74&nbsp;Mbps | 4196 | 35 | 12&#8209;23&nbsp;09:54&nbsp;CST | 31 | 2d 9h | 71.93 GB | 2weeks | 832874 | DESKTOP-M6BFT0U's owner | - |
+| [Download](./configs/KR_34_125.136.14.244.ovpn) | KR | 125.136.14.244 | 94.00&nbsp;Mbps | 580 | 23 | 12&#8209;22&nbsp;16:19&nbsp;CST | 30 | 0m | 21.11 GB | 2weeks | 542884 | DESKTOP-A5T4GGS's owner | - |
+| [Download](./configs/KR_35_121.136.113.227.ovpn) | KR | 121.136.113.227 | 92.16&nbsp;Mbps | 0 | 0 | 12&#8209;23&nbsp;09:54&nbsp;CST | 32 | 39d 5h | 0 B | 2weeks | 1320024 | ShooRan | - |
+| [Download](./configs/KR_36_175.205.138.146.ovpn) | KR | 175.205.138.146 | 86.40&nbsp;Mbps | 2014 | 29 | 12&#8209;23&nbsp;00:25&nbsp;CST | 34 | 0m | 39.60 GB | 2weeks | 564160 | DESKTOP-V899E2I's owner | - |
+| [Download](./configs/KR_37_211.111.234.8.ovpn) | KR | 211.111.234.8 | 80.89&nbsp;Mbps | 4875 | 52 | 12&#8209;23&nbsp;09:54&nbsp;CST | 37 | 7h 25m | 129.49 GB | 2weeks | 575644 | DESKTOP-N29EKDK's owner | - |
+| [Download](./configs/KR_38_221.160.244.17.ovpn) | KR | 221.160.244.17 | 80.16&nbsp;Mbps | 4607 | 22 | 12&#8209;23&nbsp;00:25&nbsp;CST | 30 | 1d 22h | 119.97 GB | 2weeks | 769029 | Haruen's owner | - |
+| [Download](./configs/KR_39_175.214.80.206.ovpn) | KR | 175.214.80.206 | 23.87&nbsp;Mbps | 2737 | 2 | 12&#8209;23&nbsp;16:09&nbsp;CST | 1 | 13h 22m | 113.17 GB | 2weeks | 589972 | DESKTOP-KDP36BH's owner | - |
 | [Download](./configs/KR_40_36.38.146.87.ovpn) | KR | 36.38.146.87 | 20.67&nbsp;Mbps | 4497 | 28 | 12&#8209;23&nbsp;09:54&nbsp;CST | 47 | 7h 25m | 122.76 GB | 2weeks | 432008 | DONG-A's owner | - |
 | [Download](./configs/TH_41_180.183.150.146.ovpn) | TH | 180.183.150.146 | 705.84&nbsp;Mbps | 2437 | 133 | 12&#8209;21&nbsp;02:12&nbsp;CST | 10 | 1d 3h | 629.88 GB | 2weeks | 793156 | LAPTOP-TU76OFJ9's owner | - |
 | [Download](./configs/TH_42_171.4.183.101.ovpn) | TH | 171.4.183.101 | 664.56&nbsp;Mbps | 1210 | 78 | 12&#8209;19&nbsp;23:17&nbsp;CST | 3 | 0m | 206.59 GB | 2weeks | 642024 | IHC-Rangsit's owner | - |
