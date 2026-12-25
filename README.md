@@ -28,13 +28,13 @@ This is an auto-generated list of VPNs retrieved from a specific source. Web vie
 | [Download](./configs/JP_21_220.153.220.188.ovpn) | JP | 220.153.220.188 | 815.51&nbsp;Mbps | 4217 | 79 | 12&#8209;26&nbsp;00:58&nbsp;CST | 4 | 2d 20h | 578.97 GB | 2weeks | 969707 | hiroto's owner | - |
 | [Download](./configs/JP_22_121.81.4.52.ovpn) | JP | 121.81.4.52 | 742.07&nbsp;Mbps | 1884 | 4 | 12&#8209;26&nbsp;00:58&nbsp;CST | 3 | 0m | 135.14 GB | 2weeks | 633115 | MSI's owner | - |
 | [Download](./configs/JP_23_126.130.157.147.ovpn) | JP | 126.130.157.147 | 508.22&nbsp;Mbps | 4926 | 31 | 12&#8209;25&nbsp;17:45&nbsp;CST | 9 | 0m | 695.11 GB | 2weeks | 673047 | 初期化めんどくさかったね's owner | - |
-| [Download](./configs/JP_24_217.178.197.40.ovpn) | JP | 217.178.197.40 | 246.77&nbsp;Mbps | 3000 | 9 | 12&#8209;25&nbsp;13:52&nbsp;CST | 3 | 0m | 223.77 GB | 2weeks | 617319 | 特殊電装's owner | - |
-| [Download](./configs/JP_25_114.190.12.244.ovpn) | JP | 114.190.12.244 | 222.95&nbsp;Mbps | 163 | 4 | 12&#8209;25&nbsp;17:45&nbsp;CST | 13 | 0m | 5.89 GB | 2weeks | 604313 | LAPTOP-VJFBNHTT's owner | - |
-| [Download](./configs/JP_26_219.109.201.3.ovpn) | JP | 219.109.201.3 | 158.90&nbsp;Mbps | 1323 | 7 | 12&#8209;25&nbsp;13:52&nbsp;CST | 9 | 10h 53m | 29.61 GB | 2weeks | 671189 | UJI10's owner | - |
-| [Download](./configs/JP_27_126.4.1.122.ovpn) | JP | 126.4.1.122 | 97.10&nbsp;Mbps | 313 | 59 | 12&#8209;25&nbsp;13:52&nbsp;CST | 12 | 0m | 4.82 GB | 2weeks | 635935 | DESKTOP-OGP5H9R's owner | - |
-| [Download](./configs/JP_28_218.216.165.13.ovpn) | JP | 218.216.165.13 | 80.27&nbsp;Mbps | 2966 | 4 | 12&#8209;25&nbsp;05:51&nbsp;CST | 3 | 0m | 383.51 GB | 2weeks | 593269 | DESKTOP-JSU7EJ4's owner | - |
-| [Download](./configs/JP_29_133.218.5.39.ovpn) | JP | 133.218.5.39 | 74.23&nbsp;Mbps | 102 | 5 | 12&#8209;26&nbsp;00:58&nbsp;CST | 26 | 7d 17h | 3.15 GB | 2weeks | 346166 | DESKTOP-S92SLFE's owner | - |
-| [Download](./configs/JP_30_153.220.219.188.ovpn) | JP | 153.220.219.188 | 31.77&nbsp;Mbps | 1873 | 16 | 12&#8209;26&nbsp;00:58&nbsp;CST | 21 | 0m | 29.39 GB | 2weeks | 601142 | DESKTOP-9AMEI7K's owner | - |
+| [Download](./configs/JP_24_114.190.12.244.ovpn) | JP | 114.190.12.244 | 222.95&nbsp;Mbps | 163 | 4 | 12&#8209;25&nbsp;17:45&nbsp;CST | 13 | 0m | 5.89 GB | 2weeks | 604313 | LAPTOP-VJFBNHTT's owner | - |
+| [Download](./configs/JP_25_126.4.1.122.ovpn) | JP | 126.4.1.122 | 97.10&nbsp;Mbps | 313 | 59 | 12&#8209;25&nbsp;13:52&nbsp;CST | 12 | 0m | 4.82 GB | 2weeks | 635935 | DESKTOP-OGP5H9R's owner | - |
+| [Download](./configs/JP_26_60.125.68.203.ovpn) | JP | 60.125.68.203 | 96.38&nbsp;Mbps | 1023 | 8 | 12&#8209;26&nbsp;05:51&nbsp;CST | 5 | 0m | 66.83 GB | 2weeks | 625711 | DESKTOP-P5027OK's owner | - |
+| [Download](./configs/JP_27_133.218.5.39.ovpn) | JP | 133.218.5.39 | 74.23&nbsp;Mbps | 102 | 5 | 12&#8209;26&nbsp;00:58&nbsp;CST | 26 | 7d 17h | 3.15 GB | 2weeks | 346166 | DESKTOP-S92SLFE's owner | - |
+| [Download](./configs/JP_28_153.220.219.188.ovpn) | JP | 153.220.219.188 | 31.77&nbsp;Mbps | 1873 | 16 | 12&#8209;26&nbsp;00:58&nbsp;CST | 21 | 0m | 29.39 GB | 2weeks | 601142 | DESKTOP-9AMEI7K's owner | - |
+| [Download](./configs/JP_29_133.32.225.179.ovpn) | JP | 133.32.225.179 | 22.11&nbsp;Mbps | 2261 | 0 | 12&#8209;26&nbsp;05:51&nbsp;CST | 9 | 0m | 185.57 GB | 2weeks | 514873 | DESKTOP-0NASVKL's owner | - |
+| [Download](./configs/JP_30_133.32.154.155.ovpn) | JP | 133.32.154.155 | 21.82&nbsp;Mbps | 2010 | 0 | 12&#8209;26&nbsp;05:51&nbsp;CST | 5 | 0m | 269.81 GB | 2weeks | 478700 | DESKTOP-66I0C6P's owner | - |
 | [Download](./configs/KR_31_118.34.194.214.ovpn) | KR | 118.34.194.214 | 780.99&nbsp;Mbps | 2864 | 44 | 12&#8209;25&nbsp;13:52&nbsp;CST | 31 | 10h 53m | 73.55 GB | 2weeks | 657400 | happyroom's owner | - |
 | [Download](./configs/KR_32_121.188.170.59.ovpn) | KR | 121.188.170.59 | 374.65&nbsp;Mbps | 719 | 9 | 12&#8209;25&nbsp;17:45&nbsp;CST | 30 | 0m | 12.34 GB | 2weeks | 547490 | DESKTOP-QLQE4BG's owner | - |
 | [Download](./configs/KR_33_211.251.8.160.ovpn) | KR | 211.251.8.160 | 314.14&nbsp;Mbps | 3913 | 1 | 12&#8209;25&nbsp;05:51&nbsp;CST | 32 | 0m | 312.00 GB | 2weeks | 536447 | LAPTOP-RQG24PTB's owner | - |
@@ -45,15 +45,15 @@ This is an auto-generated list of VPNs retrieved from a specific source. Web vie
 | [Download](./configs/KR_38_121.136.113.227.ovpn) | KR | 121.136.113.227 | 92.77&nbsp;Mbps | 0 | 0 | 12&#8209;25&nbsp;05:51&nbsp;CST | 32 | 41d 0h | 0 B | 2weeks | 1318082 | ShooRan | - |
 | [Download](./configs/KR_39_59.27.16.216.ovpn) | KR | 59.27.16.216 | 86.38&nbsp;Mbps | 2678 | 15 | 12&#8209;25&nbsp;13:52&nbsp;CST | 30 | 10h 53m | 269.41 GB | 2weeks | 583924 | DESKTOP-SSTG6PE's owner | - |
 | [Download](./configs/KR_40_61.75.20.102.ovpn) | KR | 61.75.20.102 | 64.95&nbsp;Mbps | 3681 | 4 | 12&#8209;25&nbsp;17:45&nbsp;CST | 1 | 13h 54m | 277.18 GB | 2weeks | 658413 | DESKTOP-KDP36BH's owner | - |
-| [Download](./configs/TH_41_180.183.150.146.ovpn) | TH | 180.183.150.146 | 705.84&nbsp;Mbps | 2437 | 133 | 12&#8209;21&nbsp;02:12&nbsp;CST | 10 | 1d 3h | 629.88 GB | 2weeks | 793156 | LAPTOP-TU76OFJ9's owner | - |
-| [Download](./configs/TH_42_180.183.21.7.ovpn) | TH | 180.183.21.7 | 527.71&nbsp;Mbps | 1188 | 2 | 12&#8209;23&nbsp;09:54&nbsp;CST | 4 | 0m | 51.66 GB | 2weeks | 636007 | DESKTOP-LKMKLGB's owner | - |
-| [Download](./configs/TH_43_27.130.205.155.ovpn) | TH | 27.130.205.155 | 505.41&nbsp;Mbps | 2093 | 67 | 12&#8209;21&nbsp;09:45&nbsp;CST | 13 | 9h 18m | 326.72 GB | 2weeks | 681961 | DESKTOP-02UBECV's owner | - |
-| [Download](./configs/TH_44_183.89.104.32.ovpn) | TH | 183.89.104.32 | 358.28&nbsp;Mbps | 426 | 88 | 12&#8209;22&nbsp;16:19&nbsp;CST | 11 | 1d 11h | 32.56 GB | 2weeks | 865636 | lnwllos's owner | - |
+| [Download](./configs/TH_41_180.183.21.7.ovpn) | TH | 180.183.21.7 | 527.71&nbsp;Mbps | 1188 | 2 | 12&#8209;23&nbsp;09:54&nbsp;CST | 4 | 0m | 51.66 GB | 2weeks | 636007 | DESKTOP-LKMKLGB's owner | - |
+| [Download](./configs/TH_42_27.130.205.155.ovpn) | TH | 27.130.205.155 | 505.41&nbsp;Mbps | 2093 | 67 | 12&#8209;21&nbsp;09:45&nbsp;CST | 13 | 9h 18m | 326.72 GB | 2weeks | 681961 | DESKTOP-02UBECV's owner | - |
+| [Download](./configs/TH_43_183.89.104.32.ovpn) | TH | 183.89.104.32 | 358.28&nbsp;Mbps | 426 | 88 | 12&#8209;22&nbsp;16:19&nbsp;CST | 11 | 1d 11h | 32.56 GB | 2weeks | 865636 | lnwllos's owner | - |
+| [Download](./configs/TH_44_27.130.15.39.ovpn) | TH | 27.130.15.39 | 337.96&nbsp;Mbps | 4344 | 2 | 12&#8209;26&nbsp;05:51&nbsp;CST | 3 | 0m | 828.01 GB | 2weeks | 566939 | โซกู้ด's owner | - |
 | [Download](./configs/TH_45_27.130.86.242.ovpn) | TH | 27.130.86.242 | 261.32&nbsp;Mbps | 819 | 2 | 12&#8209;25&nbsp;05:51&nbsp;CST | 8 | 0m | 73.54 GB | 2weeks | 605104 | Poovaa's owner | - |
 | [Download](./configs/TH_46_27.130.180.15.ovpn) | TH | 27.130.180.15 | 231.70&nbsp;Mbps | 3263 | 47 | 12&#8209;21&nbsp;02:12&nbsp;CST | 10 | 19h 48m | 412.79 GB | 2weeks | 696014 | DESKTOP-M9AF2U7's owner | - |
 | [Download](./configs/TH_47_27.130.176.110.ovpn) | TH | 27.130.176.110 | 213.95&nbsp;Mbps | 1389 | 18 | 12&#8209;21&nbsp;02:12&nbsp;CST | 15 | 0m | 188.86 GB | 2weeks | 622028 | Theau's owner | - |
-| [Download](./configs/TH_48_27.130.1.109.ovpn) | TH | 27.130.1.109 | 98.63&nbsp;Mbps | 4516 | 27 | 12&#8209;25&nbsp;13:52&nbsp;CST | 3 | 10h 53m | 856.50 GB | 2weeks | 645862 | DESKTOP-V6G6LT2's owner | - |
-| [Download](./configs/TH_49_183.88.86.219.ovpn) | TH | 183.88.86.219 | 84.96&nbsp;Mbps | 1955 | 34 | 12&#8209;20&nbsp;03:27&nbsp;CST | 13 | 23h 33m | 224.04 GB | 2weeks | 716791 | DESKTOP-SCJE5TM's owner | - |
+| [Download](./configs/TH_48_184.22.170.82.ovpn) | TH | 184.22.170.82 | 213.48&nbsp;Mbps | 1106 | 4 | 12&#8209;26&nbsp;05:51&nbsp;CST | 16 | 22h 59m | 144.41 GB | 2weeks | 741402 | DESKTOP-HUMM9V1's owner | - |
+| [Download](./configs/TH_49_27.130.1.109.ovpn) | TH | 27.130.1.109 | 98.63&nbsp;Mbps | 4516 | 27 | 12&#8209;25&nbsp;13:52&nbsp;CST | 3 | 10h 53m | 856.50 GB | 2weeks | 645862 | DESKTOP-V6G6LT2's owner | - |
 | [Download](./configs/TH_50_183.89.72.191.ovpn) | TH | 183.89.72.191 | 83.28&nbsp;Mbps | 772 | 46 | 12&#8209;21&nbsp;02:12&nbsp;CST | 12 | 3h 34m | 64.41 GB | 2weeks | 675312 | LAPTOP-4UO74MCD's owner | - |
 
 
