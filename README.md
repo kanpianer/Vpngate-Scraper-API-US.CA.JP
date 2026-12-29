@@ -42,20 +42,20 @@ This is an auto-generated list of VPNs retrieved from a specific source. Web vie
 | [Download](./configs/KR_35_183.109.105.63.ovpn) | KR | 183.109.105.63 | 224.91&nbsp;Mbps | 4592 | 37 | 12&#8209;29&nbsp;04:31&nbsp;CST | 27 | 0m | 175.37 GB | 2weeks | 571690 | DESKTOP-5V76HGB's owner | - |
 | [Download](./configs/KR_36_121.149.192.55.ovpn) | KR | 121.149.192.55 | 96.25&nbsp;Mbps | 370 | 45 | 12&#8209;28&nbsp;09:52&nbsp;CST | 31 | 0m | 40.33 GB | 2weeks | 597444 | DESKTOP-L1RL05R's owner | - |
 | [Download](./configs/KR_37_121.137.78.45.ovpn) | KR | 121.137.78.45 | 95.86&nbsp;Mbps | 320 | 1 | 12&#8209;29&nbsp;04:31&nbsp;CST | 33 | 0m | 8.91 GB | 2weeks | 506732 | DESKTOP-4ESA4OK's owner | - |
-| [Download](./configs/KR_38_180.64.240.34.ovpn) | KR | 180.64.240.34 | 94.22&nbsp;Mbps | 4337 | 16 | 12&#8209;28&nbsp;05:45&nbsp;CST | 38 | 7h 21m | 184.63 GB | 2weeks | 546190 | DESKTOP-3K5N3Q1's owner | - |
+| [Download](./configs/KR_38_125.190.212.76.ovpn) | KR | 125.190.212.76 | 93.63&nbsp;Mbps | 2064 | 72 | 12&#8209;29&nbsp;19:55&nbsp;CST | 39 | 0m | 55.56 GB | 2weeks | 545230 | DESKTOP-G3IR3R7's owner | - |
 | [Download](./configs/KR_39_59.13.151.39.ovpn) | KR | 59.13.151.39 | 91.01&nbsp;Mbps | 2177 | 44 | 12&#8209;28&nbsp;05:45&nbsp;CST | 31 | 1d 4h | 64.08 GB | 2weeks | 705026 | sin101's owner | - |
 | [Download](./configs/KR_40_14.35.61.7.ovpn) | KR | 14.35.61.7 | 90.06&nbsp;Mbps | 4698 | 10 | 12&#8209;29&nbsp;04:31&nbsp;CST | 31 | 2d 0h | 300.99 GB | 2weeks | 791752 | Eevi's owner | - |
 | [Download](./configs/KR_41_210.99.31.192.ovpn) | KR | 210.99.31.192 | 36.22&nbsp;Mbps | 1653 | 0 | 12&#8209;29&nbsp;04:31&nbsp;CST | 1 | 0m | 202.27 GB | 2weeks | 565999 | DESKTOP-KDP36BH's owner | - |
 | [Download](./configs/TH_42_183.89.107.254.ovpn) | TH | 183.89.107.254 | 577.51&nbsp;Mbps | 1930 | 39 | 12&#8209;27&nbsp;03:51&nbsp;CST | 11 | 0m | 240.96 GB | 2weeks | 621040 | lnwllos's owner | - |
 | [Download](./configs/TH_43_180.183.21.7.ovpn) | TH | 180.183.21.7 | 527.71&nbsp;Mbps | 1188 | 2 | 12&#8209;23&nbsp;09:54&nbsp;CST | 4 | 0m | 51.66 GB | 2weeks | 636007 | DESKTOP-LKMKLGB's owner | - |
 | [Download](./configs/TH_44_27.130.58.125.ovpn) | TH | 27.130.58.125 | 397.57&nbsp;Mbps | 88 | 2 | 12&#8209;27&nbsp;03:51&nbsp;CST | 5 | 0m | 5.01 GB | 2weeks | 609691 | Bank-Natchanon's owner | - |
-| [Download](./configs/TH_45_183.89.104.32.ovpn) | TH | 183.89.104.32 | 358.28&nbsp;Mbps | 426 | 88 | 12&#8209;22&nbsp;16:19&nbsp;CST | 11 | 1d 11h | 32.56 GB | 2weeks | 865636 | lnwllos's owner | - |
-| [Download](./configs/TH_46_27.130.15.39.ovpn) | TH | 27.130.15.39 | 337.96&nbsp;Mbps | 4344 | 2 | 12&#8209;26&nbsp;05:51&nbsp;CST | 3 | 0m | 828.01 GB | 2weeks | 566939 | โซกู้ด's owner | - |
-| [Download](./configs/TH_47_27.130.86.242.ovpn) | TH | 27.130.86.242 | 261.32&nbsp;Mbps | 819 | 2 | 12&#8209;25&nbsp;05:51&nbsp;CST | 8 | 0m | 73.54 GB | 2weeks | 605104 | Poovaa's owner | - |
-| [Download](./configs/TH_48_184.22.170.82.ovpn) | TH | 184.22.170.82 | 213.48&nbsp;Mbps | 1106 | 4 | 12&#8209;26&nbsp;05:51&nbsp;CST | 16 | 22h 59m | 144.41 GB | 2weeks | 741402 | DESKTOP-HUMM9V1's owner | - |
-| [Download](./configs/TH_49_159.192.180.153.ovpn) | TH | 159.192.180.153 | 160.82&nbsp;Mbps | 4779 | 2 | 12&#8209;27&nbsp;03:51&nbsp;CST | 4 | 0m | 131.94 GB | 2weeks | 576766 | prachya-c1626.catintranet.com's owner | - |
-| [Download](./configs/TH_50_27.130.72.137.ovpn) | TH | 27.130.72.137 | 154.15&nbsp;Mbps | 1396 | 0 | 12&#8209;27&nbsp;11:48&nbsp;CST | 4 | 7d 6h | 132.28 GB | 2weeks | 368740 | POP_NB_Gaming's owner | - |
-| [Download](./configs/TH_51_27.130.1.109.ovpn) | TH | 27.130.1.109 | 98.63&nbsp;Mbps | 4516 | 27 | 12&#8209;25&nbsp;13:52&nbsp;CST | 3 | 10h 53m | 856.50 GB | 2weeks | 645862 | DESKTOP-V6G6LT2's owner | - |
+| [Download](./configs/TH_45_27.130.15.39.ovpn) | TH | 27.130.15.39 | 337.96&nbsp;Mbps | 4344 | 2 | 12&#8209;26&nbsp;05:51&nbsp;CST | 3 | 0m | 828.01 GB | 2weeks | 566939 | โซกู้ด's owner | - |
+| [Download](./configs/TH_46_27.130.86.242.ovpn) | TH | 27.130.86.242 | 261.32&nbsp;Mbps | 819 | 2 | 12&#8209;25&nbsp;05:51&nbsp;CST | 8 | 0m | 73.54 GB | 2weeks | 605104 | Poovaa's owner | - |
+| [Download](./configs/TH_47_184.22.170.82.ovpn) | TH | 184.22.170.82 | 213.48&nbsp;Mbps | 1106 | 4 | 12&#8209;26&nbsp;05:51&nbsp;CST | 16 | 22h 59m | 144.41 GB | 2weeks | 741402 | DESKTOP-HUMM9V1's owner | - |
+| [Download](./configs/TH_48_159.192.180.153.ovpn) | TH | 159.192.180.153 | 160.82&nbsp;Mbps | 4779 | 2 | 12&#8209;27&nbsp;03:51&nbsp;CST | 4 | 0m | 131.94 GB | 2weeks | 576766 | prachya-c1626.catintranet.com's owner | - |
+| [Download](./configs/TH_49_27.130.72.137.ovpn) | TH | 27.130.72.137 | 154.15&nbsp;Mbps | 1396 | 0 | 12&#8209;27&nbsp;11:48&nbsp;CST | 4 | 7d 6h | 132.28 GB | 2weeks | 368740 | POP_NB_Gaming's owner | - |
+| [Download](./configs/TH_50_27.130.1.109.ovpn) | TH | 27.130.1.109 | 98.63&nbsp;Mbps | 4516 | 27 | 12&#8209;25&nbsp;13:52&nbsp;CST | 3 | 10h 53m | 856.50 GB | 2weeks | 645862 | DESKTOP-V6G6LT2's owner | - |
+| [Download](./configs/TH_51_183.89.73.239.ovpn) | TH | 183.89.73.239 | 78.53&nbsp;Mbps | 4152 | 19 | 12&#8209;29&nbsp;19:55&nbsp;CST | 12 | 1d 21h | 493.30 GB | 2weeks | 811201 | LAPTOP-4UO74MCD's owner | - |
 
 
 ### Note: Please respect the terms of use for each VPN.
