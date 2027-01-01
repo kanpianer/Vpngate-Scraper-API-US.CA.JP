@@ -37,11 +37,11 @@ This is an auto-generated list of VPNs retrieved from a specific source. Web vie
 | [Download](./configs/JP_30_133.175.69.3.ovpn) | JP | 133.175.69.3 | 36.89&nbsp;Mbps | 3044 | 41 | 01&#8209;01&nbsp;17:07&nbsp;CST | 52 | 4d 17h | 92.64 GB | 2weeks | 1126166 | MSI's owner | - |
 | [Download](./configs/JP_31_122.16.46.140.ovpn) | JP | 122.16.46.140 | 35.60&nbsp;Mbps | 3619 | 18 | 01&#8209;01&nbsp;03:21&nbsp;CST | 9 | 12d 19h | 152.06 GB | 2weeks | 368190 | desktop2023's owner | - |
 | [Download](./configs/KR_32_222.101.137.194.ovpn) | KR | 222.101.137.194 | 681.49&nbsp;Mbps | 2693 | 20 | 01&#8209;01&nbsp;17:07&nbsp;CST | 29 | 5d 14h | 290.13 GB | 2weeks | 1187687 | DESKTOP-R30RUGL's owner | - |
-| [Download](./configs/KR_33_125.190.212.76.ovpn) | KR | 125.190.212.76 | 431.14&nbsp;Mbps | 4371 | 65 | 01&#8209;01&nbsp;03:21&nbsp;CST | 39 | 0m | 134.54 GB | 2weeks | 541171 | DESKTOP-G3IR3R7's owner | - |
+| [Download](./configs/KR_33_112.162.149.181.ovpn) | KR | 112.162.149.181 | 513.44&nbsp;Mbps | 4054 | 17 | 01&#8209;02&nbsp;01:51&nbsp;CST | 27 | 0m | 444.17 GB | 2weeks | 577425 | DESKTOP-35KHJ84's owner | - |
 | [Download](./configs/KR_34_121.162.203.127.ovpn) | KR | 121.162.203.127 | 236.45&nbsp;Mbps | 2116 | 4 | 01&#8209;01&nbsp;03:21&nbsp;CST | 32 | 5d 21h | 60.06 GB | 2weeks | 1271305 | SUNGJAEDESK's owner | - |
 | [Download](./configs/KR_35_183.107.0.122.ovpn) | KR | 183.107.0.122 | 186.67&nbsp;Mbps | 3364 | 20 | 01&#8209;01&nbsp;17:07&nbsp;CST | 31 | 4d 17h | 37.60 GB | 2weeks | 1169576 | DESKTOP-2022BG2's owner | - |
-| [Download](./configs/KR_36_211.59.45.114.ovpn) | KR | 211.59.45.114 | 96.93&nbsp;Mbps | 2792 | 30 | 01&#8209;01&nbsp;09:05&nbsp;CST | 35 | 0m | 76.11 GB | 2weeks | 554152 | DESKTOP-L9DP2FA's owner | - |
-| [Download](./configs/KR_37_121.136.113.227.ovpn) | KR | 121.136.113.227 | 88.58&nbsp;Mbps | 0 | 0 | 12&#8209;31&nbsp;19:49&nbsp;CST | 32 | 47d 16h | 0 B | 2weeks | 1320121 | ShooRan | - |
+| [Download](./configs/KR_36_112.186.230.96.ovpn) | KR | 112.186.230.96 | 116.41&nbsp;Mbps | 3129 | 4 | 01&#8209;02&nbsp;01:51&nbsp;CST | 32 | 5d 1h | 85.39 GB | 2weeks | 1160856 | DESKTOP-JNH0M1B's owner | - |
+| [Download](./configs/KR_37_211.59.45.114.ovpn) | KR | 211.59.45.114 | 96.93&nbsp;Mbps | 2792 | 30 | 01&#8209;01&nbsp;09:05&nbsp;CST | 35 | 0m | 76.11 GB | 2weeks | 554152 | DESKTOP-L9DP2FA's owner | - |
 | [Download](./configs/KR_38_110.44.243.48.ovpn) | KR | 110.44.243.48 | 60.49&nbsp;Mbps | 3961 | 57 | 01&#8209;01&nbsp;03:21&nbsp;CST | 46 | 0m | 117.68 GB | 2weeks | 534064 | AKASATAsdf's owner | - |
 | [Download](./configs/KR_39_175.198.114.34.ovpn) | KR | 175.198.114.34 | 42.20&nbsp;Mbps | 4120 | 7 | 01&#8209;01&nbsp;03:21&nbsp;CST | 1 | 0m | 237.58 GB | 2weeks | 583679 | DESKTOP-KDP36BH's owner | - |
 | [Download](./configs/KR_40_121.177.106.148.ovpn) | KR | 121.177.106.148 | 33.06&nbsp;Mbps | 1480 | 0 | 01&#8209;01&nbsp;17:07&nbsp;CST | 26 | 0m | 23.65 GB | 2weeks | 573079 | DESKTOP-2EEFL15's owner | - |
